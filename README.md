@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://motogp.com" target="_blank">
-    <img src="images/logo.png" alt="MotoGP Logo" width="400">
+    <img src="images/motogp.png" alt="MotoGP Logo" width="400">
   </a>
 </p>
 
@@ -13,7 +13,7 @@
 ## 📸 Screenshot
 
 <p align="center">
-  <img src="images/motogp.png.png" alt="Screenshot Aplikasi" width="800">
+  <img src="images/Screenshot 2026-06-29 at 2.25.51 AM.png" alt="Screenshot Aplikasi" width="800">
 </p>
 
 ## Tentang MotoGP Ticket
